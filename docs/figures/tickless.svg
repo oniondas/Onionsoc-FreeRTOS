@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text data-owner="title" x="24" y="32" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1f2328">Tickless idle: sleep until the next deadline, then count the ticks</text>
+<text data-owner="title" x="24" y="52" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">Next task due in N = 6 ticks. Ticking idle wakes every tick; tickless idle wakes once.</text>
+<path d="M150,124 L150,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M250,124 L250,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M350,124 L350,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M450,124 L450,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M550,124 L550,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M650,124 L650,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M750,124 L750,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M850,124 L850,136" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M150,239 L150,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M250,239 L250,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M350,239 L350,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M450,239 L450,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M550,239 L550,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M650,239 L650,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M750,239 L750,251" stroke="#3d444d" stroke-width="1.3"/>
+<path d="M850,239 L850,251" stroke="#3d444d" stroke-width="1.3"/>
+<rect x="150" y="100" width="9" height="18" fill="#d55e00" opacity="0.85"/>
+<rect x="250" y="100" width="9" height="18" fill="#d55e00" opacity="0.85"/>
+<rect x="350" y="100" width="9" height="18" fill="#d55e00" opacity="0.85"/>
+<rect x="450" y="100" width="9" height="18" fill="#d55e00" opacity="0.85"/>
+<rect x="550" y="100" width="9" height="18" fill="#d55e00" opacity="0.85"/>
+<rect x="650" y="100" width="9" height="18" fill="#d55e00" opacity="0.85"/>
+<rect x="650" y="100" width="40" height="18" fill="#0072b2" opacity="0.85"/>
+<rect x="80" y="215" width="570" height="18" fill="#e7ebef" stroke="#3d444d" stroke-width="1"/>
+<rect x="650" y="215" width="40" height="18" fill="#0072b2" opacity="0.85"/>
+<rect data-box="b1" x="30" y="112" width="100" height="36" rx="5" fill="#e7ebef" stroke="#3d444d" stroke-width="1.3"/>
+<text x="80.0" y="130.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1f2328" data-owner="b1">ticking</text>
+<polygon data-box="f3" data-term="1" data-bbox="890,122.0,40.4,16" points="890,122.0 924.4,122.0 930.4,130 924.4,138.0 890,138.0" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="895.0" y="130.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#1f2328" data-owner="f3">time</text>
+<rect data-box="b4" x="30" y="227" width="100" height="36" rx="5" fill="#e7ebef" stroke="#3d444d" stroke-width="1.3"/>
+<text x="80.0" y="245.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1f2328" data-owner="b4">tickless</text>
+<polygon data-box="f6" data-term="1" data-bbox="890,237.0,40.4,16" points="890,237.0 924.4,237.0 930.4,245 924.4,253.0 890,253.0" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="895.0" y="245.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#1f2328" data-owner="f6">time</text>
+<path data-wire="w2" data-pts="130,130 890,130" d="M130.0,130.0 L890.0,130.0" fill="none" stroke="#3d444d" stroke-width="1.3" stroke-linejoin="round"/>
+<path data-wire="w5" data-pts="130,245 890,245" d="M130.0,245.0 L890.0,245.0" fill="none" stroke="#3d444d" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="150.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d0</text>
+<text x="150.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d0</text>
+<text x="250.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d1</text>
+<text x="250.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d1</text>
+<text x="350.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d2</text>
+<text x="350.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d2</text>
+<text x="450.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d3</text>
+<text x="450.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d3</text>
+<text x="550.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d4</text>
+<text x="550.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d4</text>
+<text x="650.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d5</text>
+<text x="650.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d5</text>
+<text x="750.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d6</text>
+<text x="750.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d6</text>
+<text x="850.0" y="267.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d7</text>
+<text x="850.0" y="152.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#57606a" data-owner="tick">d7</text>
+<text x="136.0" y="86.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#d55e00" data-owner="ta">tick interrupt: ~150 cycles every 100 000</text>
+<text x="365.0" y="224.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#1f2328" data-owner="tb">stop mode: core, bus, SRAM, caches clocked off</text>
+<text x="670.0" y="201.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0072b2" data-owner="tr">task runs</text>
+<text x="670.0" y="86.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0072b2" data-owner="tr2">task runs</text>
+<text x="80.0" y="201.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#57606a" data-owner="ti">idle starts</text>
+<text x="40.0" y="318.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#1f2328" data-owner="ex">1.  mtimecmp = d(N-1) = d0 + (N-1) P,  P = 100 000 clocks.   2.  WFI with PMU.DEEP if no DMA, I2C or SPI transfer is in flight.</text>
+<text x="40.0" y="342.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#1f2328" data-owner="ex">3.  Woken at time t by anything:  c = floor((t - d0) / P) + 1  ticks have passed (0 if t &lt; d0), capped at N.</text>
+<text x="40.0" y="366.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#1f2328" data-owner="ex">4.  vTaskStepTick(c),  mtimecmp = d0 + c P,  interrupts on.   All 32-bit: N P &lt; 2^31, so N &lt;= 21 473 ticks.</text>
+<text x="40.0" y="394.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#57606a" data-owner="ex">Measured over 70 ms with one task every 10 ms: 70 wake-ups ticking, 7 tickless; the stop domain was off 99.7 % of the time.</text>
+</svg>

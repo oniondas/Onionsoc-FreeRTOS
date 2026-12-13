@@ -9,8 +9,8 @@
 // One context frame, built by portasm.S on the task's own stack:
 //   word 0      mepc       where the task resumes
 //   word 1      mcause     CLIC fields mpp/mpie/mpil for the MRET
-//   words 2..30 x1, x5..x31 (ra, t0-t2, s0-s1, a0-a7, s2-s11, t3-t6)
-//   word 31     padding    keeps the frame 128 bytes = a multiple of 16
+//   words 2..29 x1, x5..x31 (ra, t0-t2, s0-s1, a0-a7, s2-s11, t3-t6)
+//   words 30-31 padding    keeps the frame 128 bytes = a multiple of 16
 // gp (x3) and tp (x4) are the same for every task and are not saved.
 #define FRAME_WORDS   32
 #define F_MEPC        0

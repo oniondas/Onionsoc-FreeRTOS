@@ -58,7 +58,7 @@ This is the scheme Cortex-M ports use with PendSV. The CLIC makes it possible
 here because it has levels; a plain CLINT does not.
 
 **Frame.** 128 bytes on the task's own stack: `mepc`, `mcause`, `x1`,
-`x5`–`x31`, one pad word (16-byte alignment, as the psABI requires). `gp` and
+`x5`–`x31`, two pad words (16-byte alignment, as the psABI requires). `gp` and
 `tp` are the same for every task and are not saved. `mcause` matters on a CLIC:
 its `mpil`, `mpie` and `mpp` fields are what the final `mret` restores, so a new
 task's first frame holds `mcause = (3 << 28) | (1 << 27)`: return to M-mode, MIE

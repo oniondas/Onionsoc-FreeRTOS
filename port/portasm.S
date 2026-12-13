@@ -6,7 +6,7 @@
 #
 # Task frame (128 bytes, on the task's own stack; port.c builds the first one):
 #   0 mepc | 4 mcause | 8 ra | 12..20 t0-t2 | 24..28 s0-s1 | 32..60 a0-a7 |
-#   64..103 s2-s11 | 104..116 t3-t6 | 120..127 pad
+#   64..100 s2-s11 | 104..116 t3-t6 | 120..127 pad
 # gp and tp are never saved: every task shares them.
 
 #define KERNEL_THRESH ((4 << 5) | 0x1F)     /* configKERNEL_MAX_LEVEL = 4 */

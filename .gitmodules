@@ -1,0 +1,6 @@
+[submodule "soc"]
+	path = soc
+	url = https://github.com/oniondas/Onion-SOC.git
+[submodule "kernel"]
+	path = kernel
+	url = https://github.com/FreeRTOS/FreeRTOS-Kernel.git

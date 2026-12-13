@@ -1,0 +1,61 @@
+05:46:25 programming FPGA: top.bit
+05:46:27   empty
+05:46:27   Jtag frequency : requested 10.00MHz  -> real 10.00MHz
+05:46:27   Open file DONE
+05:46:27   Parse file DONE
+05:46:27   load program
+05:46:27   Load SRAM: [===========================                       ] 54.00%
+05:46:27   Load SRAM: [==================================================] 100.00%
+05:46:27   Done
+05:46:27   Shift IR 35
+05:46:27   ir: 1 isc_done 1 isc_ena 0 init 1 done 1
+05:46:27 | OSOC
+05:46:27 OSOC banner seen: sending rtosdemo.bin (25820 bytes, sum 0x001f7dfa)
+05:46:30 boot ROM checksum echo: 0x001f7dfa -> OK
+05:46:30 | @READY heap_free=10160
+05:46:30 | 
+05:46:30 | OnionSoC FreeRTOS demo. Type help.
+05:46:31 host: typing "help"
+05:46:31 | > commands: ps stats sensor dma mem led <ms> help press
+05:46:32 host: typing "ps"
+05:46:33 | > name     prio state stackfree cpu%
+05:46:33 | shell    2    run 796 0
+05:46:33 | IDLE     0    ready 380 98
+05:46:33 | sensor   3    block 476 0
+05:46:33 | dma      2    block 332 1
+05:46:33 | blink    1    block 428 0
+05:46:33 | button   6    block 508 0
+05:46:33 | monitor  2    block 348 0
+05:46:34 host: typing "stats"
+05:46:34 | > uptime_ms=7277 sleep_permille=548 stop_permille=548 wakes=446
+05:46:35 host: typing "sensor"
+05:46:36 | > temp=0 reads=0 errors=279 alarm=0
+05:46:37 host: typing "dma"
+05:46:37 | > dma ok=710 bad=0
+05:46:38 host: typing "mem"
+05:46:39 | > heap total=16384 free=9296 min_free=9296
+05:46:40 host: typing "press"
+05:46:40 | > press: edge -> button task 1286 cycles, presses=1
+05:46:41 host: typing "press"
+05:46:42 | > press: edge -> button task 1299 cycles, presses=2
+05:46:43 host: typing "press"
+05:46:43 | > press: edge -> button task 1284 cycles, presses=3
+05:46:44 host: typing "press"
+05:46:45 | > press: edge -> button task 1299 cycles, presses=4
+05:46:46 host: typing "press"
+05:46:46 | > press: edge -> button task 1283 cycles, presses=5
+05:46:47 host: typing "led 200"
+05:46:48 | > led period 200 ms
+05:46:49 host: typing "stats"
+05:46:49 | > uptime_ms=22300 sleep_permille=838 stop_permille=838 wakes=2038
+05:46:50 host: typing "ps"
+05:46:50 | > name     prio state stackfree cpu%
+05:46:50 | shell    2    run 796 0
+05:46:50 | IDLE     0    ready 380 98
+05:46:50 | dma      2    block 332 1
+05:46:50 | sensor   3    block 476 0
+05:46:50 | blink    1    block 428 0
+05:46:50 | monitor  2    block 348 0
+05:46:50 | button   6    block 508 0
+05:47:17 | > 
+05:47:17 done, 1 load(s)

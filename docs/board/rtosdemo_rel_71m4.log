@@ -1,0 +1,41 @@
+05:47:18 programming FPGA: top.bit
+05:47:20   empty
+05:47:20   Jtag frequency : requested 10.00MHz  -> real 10.00MHz
+05:47:20   Open file DONE
+05:47:20   Parse file DONE
+05:47:20   load program
+05:47:20   Load SRAM: [===========================                       ] 54.00%
+05:47:20   Load SRAM: [==================================================] 100.00%
+05:47:20   Done
+05:47:20   Shift IR 35
+05:47:20   ir: 1 isc_done 1 isc_ena 0 init 1 done 1
+05:47:20 | OSOC
+05:47:20 OSOC banner seen: sending rtosdemo_rel.bin (22740 bytes, sum 0x001bb762)
+05:47:23 boot ROM checksum echo: 0x001bb762 -> OK
+05:47:23 | @READY heap_free=10160
+05:47:23 | 
+05:47:23 | OnionSoC FreeRTOS demo. Type help.
+05:47:24 host: typing "help"
+05:47:24 | > commands: ps stats sensor dma mem led <ms> help press
+05:47:25 host: typing "stats"
+05:47:25 | > uptime_ms=5397 sleep_permille=467 stop_permille=467 wakes=276
+05:47:27 host: typing "sensor"
+05:47:27 | > temp=0 reads=0 errors=204 alarm=0
+05:47:28 host: typing "dma"
+05:47:28 | > dma ok=559 bad=0
+05:47:30 host: typing "mem"
+05:47:30 | > heap total=16384 free=9296 min_free=9296
+05:47:31 host: typing "press"
+05:47:31 | > press: edge -> button task 970 cycles, presses=1
+05:47:33 host: typing "press"
+05:47:33 | > press: edge -> button task 945 cycles, presses=2
+05:47:34 host: typing "press"
+05:47:34 | > press: edge -> button task 1049 cycles, presses=3
+05:47:36 host: typing "press"
+05:47:36 | > press: edge -> button task 1066 cycles, presses=4
+05:47:37 host: typing "press"
+05:47:37 | > press: edge -> button task 964 cycles, presses=5
+05:47:39 host: typing "stats"
+05:47:39 | > uptime_ms=18904 sleep_permille=834 stop_permille=834 wakes=1690
+05:48:00 | > 
+05:48:00 done, 1 load(s)

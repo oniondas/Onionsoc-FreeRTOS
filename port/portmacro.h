@@ -126,8 +126,12 @@ void vPortSuppressTicksAndSleep(TickType_t xExpectedIdleTime);
 
 // Run-time statistics clock: mtime (core clocks, keeps counting through sleep;
 // mcycle stops while the core clock is gated, so it would hide idle time).
-#define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()  do { } while (0)
-#define portGET_RUN_TIME_COUNTER_VALUE()          (*(volatile uint32_t *)0x20002010u)
+// Counted from the scheduler start: mtime runs from reset, and on the board the
+// seconds spent in the boot ROM loader would otherwise be booked to whichever
+// task ran first (the simulation starts at mtime ~ 0 and never showed it).
+extern volatile uint32_t port_rt_base;
+#define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()  (port_rt_base = *(volatile uint32_t *)0x20002010u)
+#define portGET_RUN_TIME_COUNTER_VALUE()          (*(volatile uint32_t *)0x20002010u - port_rt_base)
 
 #ifdef __cplusplus
 }

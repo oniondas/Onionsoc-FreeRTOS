@@ -1,0 +1,104 @@
+05:46:11 programming FPGA: top.bit
+05:46:13   empty
+05:46:13   Jtag frequency : requested 10.00MHz  -> real 10.00MHz
+05:46:13   Open file DONE
+05:46:13   Parse file DONE
+05:46:13   load program
+05:46:13   Load SRAM: [===========================                       ] 54.00%
+05:46:13   Load SRAM: [==================================================] 100.00%
+05:46:13   Done
+05:46:13   Shift IR 35
+05:46:13   ir: 1 isc_done 1 isc_ena 0 init 1 done 1
+05:46:13 | OSOC
+05:46:13 OSOC banner seen: sending rtosbench.bin (23652 bytes, sum 0x001d61a5)
+05:46:16 boot ROM checksum echo: 0x001d61a5 -> OK
+05:46:16 | @START
+05:46:16 | @R yield_cycles 280
+05:46:16 |   [PASS] two equal-priority tasks alternate on every taskYIELD()
+05:46:16 | @R stack_free_yield_task_words 207
+05:46:16 | @R notify_give_to_wake_min 599
+05:46:16 | @R notify_give_to_wake_avg 606
+05:46:16 | @R notify_give_to_wake_max 890
+05:46:16 | @R notify_round_trip_min 1404
+05:46:16 | @R notify_round_trip_avg 1414
+05:46:16 | @R notify_round_trip_max 1761
+05:46:16 |   [PASS] notify: every give woke the waiter
+05:46:16 | @R sem_give_to_wake_min 643
+05:46:16 | @R sem_give_to_wake_avg 643
+05:46:16 | @R sem_give_to_wake_max 663
+05:46:16 | @R sem_round_trip_min 1718
+05:46:16 | @R sem_round_trip_avg 1728
+05:46:16 | @R sem_round_trip_max 2011
+05:46:16 |   [PASS] semaphore: every give woke the waiter
+05:46:16 | @R isr_pend_to_isr_min 61
+05:46:16 | @R isr_pend_to_isr_avg 61
+05:46:16 | @R isr_pend_to_isr_max 61
+05:46:16 | @R isr_isr_to_task_min 618
+05:46:16 | @R isr_isr_to_task_avg 618
+05:46:16 | @R isr_isr_to_task_max 635
+05:46:16 | @R isr_pend_to_task_min 679
+05:46:16 | @R isr_pend_to_task_avg 679
+05:46:16 | @R isr_pend_to_task_max 696
+05:46:16 |   [PASS] common-entry ISR -> task: every interrupt woke the task
+05:46:16 |   [PASS] common-entry ISR ran on the interrupt stack (mscratchcswl swap)
+05:46:16 | @R vec_pend_to_isr_min 34
+05:46:16 | @R vec_pend_to_isr_avg 34
+05:46:16 | @R vec_pend_to_isr_max 34
+05:46:16 | @R vec_isr_to_task_min 602
+05:46:16 | @R vec_isr_to_task_avg 610
+05:46:16 | @R vec_isr_to_task_max 894
+05:46:16 | @R vec_pend_to_task_min 636
+05:46:16 | @R vec_pend_to_task_avg 644
+05:46:16 | @R vec_pend_to_task_max 928
+05:46:16 |   [PASS] vectored ISR -> task: every interrupt woke the task
+05:46:16 |   [PASS] hardware-vectored ISR ran on the task stack (no swap, as documented)
+05:46:16 | @R crit_level7_latency 20
+05:46:16 | @R crit_level3_latency 2053
+05:46:16 | @R crit_length 2006
+05:46:16 | @R mie_level7_latency 2017
+05:46:16 | @R mie_level3_latency 2061
+05:46:17 |   [PASS] in a FreeRTOS critical section a level-7 interrupt is still taken at once (< 40 cycles)
+05:46:17 |   [PASS] in a FreeRTOS critical section a level-3 interrupt waits for the exit
+05:46:17 |   [PASS] with MIE off both wait (the cost the threshold avoids)
+05:46:17 | @R tick_cost_min 46
+05:46:17 | @R tick_cost_avg 139
+05:46:17 | @R tick_cost_max 189
+05:46:17 |   [PASS] one stolen-time gap per tick (20 +- 1 in 20 periods)
+05:46:17 | @R sleep_tickless_stop_span_mt 5001147
+05:46:17 | @R sleep_tickless_stop_sleep_mt 4979215
+05:46:17 | @R sleep_tickless_stop_stop_mt 4979201
+05:46:17 | @R sleep_tickless_stop_wakes 7
+05:46:17 | @R sleep_tickless_stop_permille 995
+05:46:17 | @R sleep_tickless_stop_period_min_mt 714276
+05:46:17 | @R sleep_tickless_stop_period_max_mt 714280
+05:46:17 | @R sleep_tickless_stop_idle_sleeps 0
+05:46:17 | @R sleep_tickless_stop_idle_stops 7
+05:46:17 |   [PASS] blink period exactly 10 ticks (+-200 clocks jitter, no drift)
+05:46:17 | @R sleep_tickless_sleep_span_mt 5001182
+05:46:17 | @R sleep_tickless_sleep_sleep_mt 4980320
+05:46:17 | @R sleep_tickless_sleep_stop_mt 0
+05:46:17 | @R sleep_tickless_sleep_wakes 7
+05:46:17 | @R sleep_tickless_sleep_permille 995
+05:46:17 | @R sleep_tickless_sleep_period_min_mt 714280
+05:46:17 | @R sleep_tickless_sleep_period_max_mt 714284
+05:46:17 | @R sleep_tickless_sleep_idle_sleeps 7
+05:46:17 | @R sleep_tickless_sleep_idle_stops 0
+05:46:17 |   [PASS] blink period exactly 10 ticks (+-200 clocks jitter, no drift)
+05:46:17 | @R sleep_tick_wfi_span_mt 5001202
+05:46:17 | @R sleep_tick_wfi_sleep_mt 4959466
+05:46:17 | @R sleep_tick_wfi_stop_mt 0
+05:46:17 | @R sleep_tick_wfi_wakes 70
+05:46:17 | @R sleep_tick_wfi_permille 991
+05:46:17 | @R sleep_tick_wfi_period_min_mt 714267
+05:46:17 | @R sleep_tick_wfi_period_max_mt 714280
+05:46:17 | @R sleep_tick_wfi_idle_sleeps 70
+05:46:17 | @R sleep_tick_wfi_idle_stops 0
+05:46:17 |   [PASS] blink period exactly 10 ticks (+-200 clocks jitter, no drift)
+05:46:17 | @R heap_total 16384
+05:46:17 | @R heap_min_free 11520
+05:46:17 | @R isr_stack_bytes 1024
+05:46:17 | @R isr_stack_used 132
+05:46:17 | @R runner_stack_free_words 287
+05:46:17 | @R idle_stack_free_words 95
+05:46:17 | @DONE 0
+05:46:17 done, 1 load(s)

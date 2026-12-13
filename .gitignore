@@ -1,5 +1,7 @@
 build/
 build-rel/
+build-board/
+build-board-rel/
 tb/sim_build/
 tb/logs/
 tb/results.xml

@@ -1,7 +1,7 @@
 # rtosbench — FreeRTOS on OnionSoC: port measurements (tb/test_rtosbench.py)
 #   make            debug build (asserts, stack-overflow check, run-time stats) -> build/
 #   make release    the same without them (-DRTOS_RELEASE)                      -> build-rel/
-# Add EXTRA=-DSOC_CLK_HZ=71428571 (and leave out CONSOLE_SIM) for the 71.4 MHz Arty bitstream.
+# Arty board (71.4 MHz v2.2 bitstream): make B=build-board CONSOLE=-DBOARD EXTRA=-DSOC_CLK_HZ=71428571
 include ../../rtos.mk
 B       ?= build
 CONSOLE ?= -DCONSOLE_SIM

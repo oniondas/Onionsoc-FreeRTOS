@@ -28,6 +28,8 @@
 
 #ifdef CONSOLE_SIM
 #define DEMO_BAUD (SOC_CLK_HZ / 5u)     // simulation: 5 clocks per bit (bench uart_div = 4)
+#elif defined(BOARD)
+#define DEMO_BAUD (SOC_CLK_HZ / 868u)   // Arty: the boot ROM's console rate (divisor 867)
 #else
 #define DEMO_BAUD 115200u
 #endif
@@ -40,6 +42,10 @@
 #define SENSOR_REG   0x10
 #define ALARM_LIMIT  3500u
 #define ALARM_HYST   100u
+// Arty build (CONSOLE=-DBOARD): arty_top.sv loops gpio_o[28] back to GPIO 4, so
+// the shell command "press" can make a real edge on the button pin and time it.
+#define PIN_PRESS    28
+static volatile uint32_t press_t1;
 
 static QueueHandle_t temp_q;
 static volatile uint32_t blink_ms = 50;
@@ -52,6 +58,7 @@ static void button_task(void *p) {
     for (;;) {
         if (rtos_gpio_wait(PIN_BUTTON, portMAX_DELAY) != DRV_OK) continue;
         gpio_set(1u << PIN_ANSWER);                 // the measured edge
+        press_t1 = cycles();
         button_presses++;
         vTaskDelay(1);
         gpio_clear(1u << PIN_ANSWER);
@@ -158,6 +165,8 @@ static void shell_task(void *p) {
             rtos_printf("commands: ps stats sensor dma mem led <ms> help%s\r\n",
 #ifdef CONSOLE_SIM
                         " exit"
+#elif defined(BOARD)
+                        " press"
 #else
                         ""
 #endif
@@ -170,6 +179,17 @@ static void shell_task(void *p) {
         else if (streq(line, "mem"))
             rtos_printf("heap total=%u free=%u min_free=%u\r\n", (uint32_t)configTOTAL_HEAP_SIZE,
                         (uint32_t)xPortGetFreeHeapSize(), (uint32_t)xPortGetMinimumEverFreeHeapSize());
+#ifdef BOARD
+        else if (streq(line, "press")) {            // loopback edge on GPIO 4, timed in cycles
+            uint32_t n0 = button_presses;
+            uint32_t t0 = cycles();
+            gpio_set(1u << PIN_PRESS);
+            vTaskDelay(2);
+            gpio_clear(1u << PIN_PRESS);
+            rtos_printf("press: edge -> button task %u cycles, presses=%u\r\n",
+                        button_presses != n0 ? press_t1 - t0 : 0, button_presses);
+        }
+#endif
         else if (starts(line, "led ")) {
             uint32_t ms = atou(line + 4);
             if (ms >= 2 && ms <= 5000) { blink_ms = ms; rtos_printf("led period %u ms\r\n", ms); }
@@ -192,8 +212,8 @@ static void shell_task(void *p) {
 int main(void) {
     irq_init();
     timer_init(0);
-    gpio_output((1u << PIN_LED) | (1u << PIN_ANSWER) | (1u << PIN_ALARM));
-    gpio_clear((1u << PIN_LED) | (1u << PIN_ANSWER) | (1u << PIN_ALARM));
+    gpio_output((1u << PIN_LED) | (1u << PIN_ANSWER) | (1u << PIN_ALARM) | (1u << PIN_PRESS));
+    gpio_clear((1u << PIN_LED) | (1u << PIN_ANSWER) | (1u << PIN_ALARM) | (1u << PIN_PRESS));
     temp_q = xQueueCreate(4, sizeof(uint32_t));
     if (rtos_drv_init(DEMO_BAUD, 400000) != DRV_OK) { printf("rtos_drv_init failed\n"); return 1; }
     xTaskCreate(button_task,  "button",  192, 0, 6, 0);

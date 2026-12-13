@@ -81,6 +81,8 @@ static void port_tick_isr(void) {
 }
 
 // ---------------------------------------------------------------- scheduler start
+volatile uint32_t port_rt_base;                     // run-time stats origin (portmacro.h)
+
 BaseType_t xPortStartScheduler(void) {
     // Interrupts are masked to KERNEL_MAX by the kernel at this point (it called
     // portDISABLE_INTERRUPTS). The CLIC is already set up by irq_init(); the

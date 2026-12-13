@@ -12,7 +12,9 @@ At the end you should be able to write a port for a chip of your own.
 The FreeRTOS kernel (V11.3.3, MIT) is used unmodified. Everything else here,
 including the port, the task-aware drivers, the demo, the benchmarks and the
 tests, was written for this chip. All of it runs on the full SoC RTL in
-simulation.
+simulation, and on a real Arty A7 FPGA board, where the cycle counts match a
+simulation of the same binary
+([docs/BOARD.md](docs/BOARD.md)).
 
 | Contents | |
 |---|---|
@@ -357,8 +359,9 @@ time.
 
 ## 10. Results
 
-RTL simulation of the full SoC at 100 MHz, release build. These are not
-board measurements.
+RTL simulation of the full SoC at 100 MHz, release build. The board run
+([docs/BOARD.md](docs/BOARD.md)) gives the same cycle counts for the same
+binary.
 
 | Measurement | Cycles |
 |---|---:|

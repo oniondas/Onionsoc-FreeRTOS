@@ -4,8 +4,8 @@ All numbers come from RTL simulation of the full SoC (`soc_top`: core, caches,
 crossbar, CLIC, every peripheral) in Verilator, running the real firmware
 images. The simulator is cycle-exact for this synchronous design, so cycle
 counts are what the chip does; times assume the 100 MHz simulation clock (the
-Arty build runs at 71.4 MHz: multiply times by 1.4). They are not board
-measurements; see "What this does and does not show" at the end.
+Arty build runs at 71.4 MHz: multiply times by 1.4). The same firmware has
+since run on a real Arty A7 with matching cycle counts: see [BOARD.md](BOARD.md).
 
 Reproduce: `python3 tb/run.py` (all three pass: `rtosbench` debug 14/14,
 `rtosbench` release 14/14, `rtosdemo` 21/21 bench checks).
@@ -195,5 +195,6 @@ jitter does not accumulate.
 * **Does not show:** board behaviour that the simulation does not model:
   real I2C devices and their timing, UART at 115 200 baud (the simulation
   runs it at 20 Mbaud to save time), power. The v2.2 bitstream that ran
-  CoreMark, `clictest` and `pmutest` on the Arty A7 is the same RTL, so a
-  board run is expected to match, but it has not been done for this firmware.
+  CoreMark, `clictest` and `pmutest` on the Arty A7 is the same RTL. A board
+  run of this firmware was done on 13 Dec 2026 and matches the simulation
+  cycle for cycle for the same binary: [BOARD.md](BOARD.md).
